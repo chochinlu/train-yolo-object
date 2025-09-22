@@ -1,3 +1,6 @@
 custom_data
 data
 data.yaml
+runs
+test-train-result.py
+*.pt
