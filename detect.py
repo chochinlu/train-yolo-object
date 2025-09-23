@@ -1,3 +1,9 @@
+#
+# 使用 ultralytics YOLO 在相機或影片上進行物件偵測
+# python detect.py --source 0
+# python detect.py --source path/to/video.mp4 --weights runs/detect/train2/weights/best.pt --conf 0.3
+#
+
 import cv2
 import sys
 import argparse
