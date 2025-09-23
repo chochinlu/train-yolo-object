@@ -4,4 +4,6 @@ data.yaml
 runs
 test-train-result.py
 *.pt
-detection_result*.png
+detection_result_*.png
+detection_result.png
+__pycache__
