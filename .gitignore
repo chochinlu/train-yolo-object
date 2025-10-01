@@ -7,3 +7,4 @@ test-train-result.py
 detection_result_*.png
 detection_result.png
 __pycache__
+*.mp4
